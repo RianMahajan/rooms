@@ -1,0 +1,17 @@
+[project]
+name = "rooms"
+version = "0.1.0"
+description = "A lightweight Python engine for building text-based adventure games with rooms, paths, and game-over states."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {file = "LICENSE.txt"}
+authors = [
+    {name = "Rian Mahajan"},
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: Other/Proprietary License",
+    "Operating System :: OS Independent",
+    "Topic :: Games/Entertainment",
+]
+
